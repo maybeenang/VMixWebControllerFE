@@ -170,11 +170,13 @@ export const sendChangeJudulMatch = (judulMatch: string) => {
     SelectedName: "judul game.Text",
   });
 
+  const tournamentPrefix = import.meta.env.VITE_TOURNAMENT_PREFIX || "MLBB TOURNAMENT";
+
   // judul game caster headline
   sendVMixCommand({
     Function: "SetText",
     Input: import.meta.env.VITE_CASTERHEADLINE_GTZIP,
-    Value: `KOMINFO KARNAVAL 2024 MLBB | ${judulMatch}`,
+    Value: `${tournamentPrefix} | ${judulMatch}`,
     SelectedName: "HEADLINE.Text",
   });
 
@@ -182,7 +184,7 @@ export const sendChangeJudulMatch = (judulMatch: string) => {
   sendVMixCommand({
     Function: "SetText",
     Input: import.meta.env.VITE_WAITING_GTZIP,
-    Value: `KOMINFO KARNAVAL 2024 MLBB | ${judulMatch}`,
+    Value: `${tournamentPrefix} | ${judulMatch}`,
     SelectedName: "JUDUL HEADLINE.Text",
   });
 };

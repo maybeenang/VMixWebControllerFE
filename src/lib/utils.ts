@@ -15,7 +15,10 @@ export function cn(...inputs: ClassValue[]) {
   return twMerge(clsx(inputs));
 }
 
-export const socketClient = io(import.meta.env.VITE_SOCKETCLIENT, {});
+export const socketClient = io(
+  import.meta.env.VITE_SOCKETCLIENT || "http://localhost:3000",
+  {},
+);
 
 export const xmlParser = new XMLParser();
 
