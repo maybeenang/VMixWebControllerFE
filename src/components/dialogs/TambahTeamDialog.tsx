@@ -36,7 +36,7 @@ export const TambahTeamDialog = () => {
           <DialogHeader>
             <DialogTitle>Tambah Team</DialogTitle>
             <DialogDescription>
-              Masukan nama dan player tim yang ingin di masukan lorem
+              Masukkan nama, alias, dan daftar pemain tim.
             </DialogDescription>
           </DialogHeader>
           <TeamForm />
